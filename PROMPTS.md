@@ -1,0 +1,1 @@
+Create a modern FAQ section for a DevConf 2026 conference website using only HTML and CSS. The section should contain four unique questions with answers and match the existing blue and white conference theme.
